@@ -7,7 +7,10 @@ authors = [
     { name = "AnantAgrawal29", email = "agrawalanant2021@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+]
 
 [project.scripts]
 langchain-demo = "langchain_demo:main"
