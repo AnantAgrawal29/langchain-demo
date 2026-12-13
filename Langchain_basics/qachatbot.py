@@ -25,7 +25,7 @@ with st.sidebar:
     api_key = st.text_input("Groq API Key", type="password", help="GET Free API Key at console.groq.com")
 
     ## Model Selection
-    model_name = st.selectbox("Model", ["groq:openai/gpt-oss-20b", "groq-chat-4.0"], index=0)
+    model_name = st.selectbox("Model", ["openai/gpt-oss-20b", "groq-chat-4.0"], index=0)
 
     # Clear Button
     if st.button("Clear Chat"):
