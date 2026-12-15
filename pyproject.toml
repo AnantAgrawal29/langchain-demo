@@ -11,11 +11,15 @@ dependencies = [
     "dotenv>=0.9.9",
     "ipykernel>=7.4.0",
     "langchain>=1.5.2",
+    "langchain-arxiv-retriever>=1.0.0",
+    "langchain-community>=0.4.2",
     "langchain-groq>=1.2.1",
     "langchain-openai>=1.8.8",
+    "langchain-tavily>=0.2.18",
     "langgraph>=1.2.25",
     "python-dotenv>=1.2.4",
     "streamlit>=1.68.0",
+    "wikipedia>=1.4.0",
 ]
 
 [project.scripts]
